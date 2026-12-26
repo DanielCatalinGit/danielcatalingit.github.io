@@ -12,7 +12,13 @@
     "lint": "ng lint",
     "lint:fix": "ng lint --fix",
     "prepare": "husky",
-    "test:ci": "ng test --configuration=ci"
+    "test:ci": "ng test --configuration=ci",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run --browser edge",
+    "cy:run:ci": "cypress run --browser chrome",
+    "e2e": "start-server-and-test start http://localhost:4200 cy:run",
+    "e2e:ci": "start-server-and-test start http://localhost:4200 cy:run:ci",
+    "e2e:open": "start-server-and-test start http://localhost:4200 cy:open"
   },
   "lint-staged": {
     "*.{ts,html}": [
@@ -46,12 +52,14 @@
     "@tailwindcss/postcss": "^4.1.12",
     "@vitest/coverage-v8": "^5.1.2",
     "angular-eslint": "22.9.0",
+    "cypress": "^16.7.0",
     "eslint": "^10.17.0",
     "husky": "^9.1.7",
     "jsdom": "^31.0.0",
     "lint-staged": "^17.7.1",
     "postcss": "^8.5.3",
     "prettier": "^3.8.1",
+    "start-server-and-test": "^3.0.13",
     "tailwindcss": "^4.1.12",
     "typescript": "~6.0.2",
     "typescript-eslint": "8.73.0",
