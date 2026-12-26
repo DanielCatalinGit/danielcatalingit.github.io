@@ -56,3 +56,7 @@ Agents propose changes; a human reviews and commits every one of them.
 The `starter-template` tag marks the commit with tooling and architecture only:
 
     git clone --branch starter-template https://github.com/DanielCatalinGit/danielcatalingit.github.io.git my-app
+
+## License
+
+Code under the [MIT License](LICENSE). Personal content (texts, CV and images) © Daniel Catalin, all rights reserved.
