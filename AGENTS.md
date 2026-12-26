@@ -22,6 +22,8 @@ Layers: app shell, core, shared, features. Read the README in each folder before
 Import across layers with aliases: @core/_, @shared/_, @features/*. No relative paths across layers.
 Import a feature only through its index.ts. Features never import other features.
 New domains go in src/app/features/<domain>/ following the anatomy in features/README.md.
+Layer boundaries are enforced by no-restricted-imports in eslint.config.js. Never weaken or bypass them.
+Layer boundaries are enforced by no-restricted-imports in eslint.config.js. Never weaken or bypass them.
 
 ## Angular conventions
 
