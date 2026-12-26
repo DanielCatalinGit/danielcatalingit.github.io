@@ -18,7 +18,8 @@
     "cy:run:ci": "cypress run --browser chrome",
     "e2e": "start-server-and-test start http://localhost:4200 cy:run",
     "e2e:ci": "start-server-and-test start http://localhost:4200 cy:run:ci",
-    "e2e:open": "start-server-and-test start http://localhost:4200 cy:open"
+    "e2e:open": "start-server-and-test start http://localhost:4200 cy:open",
+    "typecheck:e2e": "tsc -p cypress/tsconfig.json --noEmit"
   },
   "lint-staged": {
     "*.{ts,html}": [
