@@ -14,6 +14,7 @@ Tailwind CSS 4, Vitest. Static site deployed to GitHub Pages.
 - Lint: ng lint (step 4)
 - E2E: (step 9)
 - Format: npm run format (check: npm run format:check)
+- Lint: npm run lint (fix: npm run lint:fix)
 
 ## Architecture
 
@@ -41,3 +42,4 @@ Tailwind CSS 4, Vitest. Static site deployed to GitHub Pages.
 - Run lint and unit tests before saying a task is done.
 - Suggest commit messages in Conventional Commits format.
 - Do not change formatting rules. Run npm run format before finishing a task.
+- Never silence lint rules with eslint-disable comments. Fix the cause or ask
