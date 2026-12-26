@@ -19,7 +19,9 @@
     "e2e": "start-server-and-test start http://localhost:4200 cy:run",
     "e2e:ci": "start-server-and-test start http://localhost:4200 cy:run:ci",
     "e2e:open": "start-server-and-test start http://localhost:4200 cy:open",
-    "typecheck:e2e": "tsc -p cypress/tsconfig.json --noEmit"
+    "typecheck:e2e": "tsc -p cypress/tsconfig.json --noEmit",
+    "start:en": "ng serve --configuration=en",
+    "i18n:extract": "ng extract-i18n --output-path src/locale"
   },
   "lint-staged": {
     "*.{ts,html}": [
@@ -47,6 +49,7 @@
     "@angular/build": "^22.3.2",
     "@angular/cli": "^22.3.2",
     "@angular/compiler-cli": "^22.3.0",
+    "@angular/localize": "^22.3.4",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@eslint/js": "^10.0.1",
