@@ -48,3 +48,4 @@ Layer boundaries are enforced by no-restricted-imports in eslint.config.js. Neve
 - Suggest commit messages in Conventional Commits format.
 - Do not change formatting rules. Run npm run format before finishing a task.
 - Never silence lint rules with eslint-disable comments. Fix the cause or ask
+- CI (.github/workflows/ci.yml) runs lint, format check, unit tests with coverage, build and e2e. A task is not done until all of them pass locally.
