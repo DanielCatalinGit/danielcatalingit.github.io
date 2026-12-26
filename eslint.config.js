@@ -16,6 +16,7 @@ module.exports = defineConfig([
     processor: angular.processInlineTemplates,
     rules: {
       '@angular-eslint/prefer-signals': 'error',
+      '@typescript-eslint/no-extraneous-class': ['error', { allowWithDecorator: true }],
       'no-console': ['warn', { allow: ['warn', 'error'] }],
       '@angular-eslint/directive-selector': [
         'error',
