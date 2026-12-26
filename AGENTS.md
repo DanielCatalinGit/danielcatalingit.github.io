@@ -18,7 +18,10 @@ Tailwind CSS 4, Vitest. Static site deployed to GitHub Pages.
 
 ## Architecture
 
-- Domain folders and import boundaries: (step 6 and 7)
+Layers: app shell, core, shared, features. Read the README in each folder before adding files.
+Import across layers with aliases: @core/_, @shared/_, @features/*. No relative paths across layers.
+Import a feature only through its index.ts. Features never import other features.
+New domains go in src/app/features/<domain>/ following the anatomy in features/README.md.
 
 ## Angular conventions
 
