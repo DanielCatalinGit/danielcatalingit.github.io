@@ -15,6 +15,8 @@ Vitest and Cypress. Static site deployed to GitHub Pages.
 - Lint: `npm run lint` (fix: `npm run lint:fix`)
 - Format: `npm run format` (check: `npm run format:check`)
 - Build: `npm run build`
+- Dev server in English: npm run start:en
+- Extract texts to translate: npm run i18n:extract
 
 ## Architecture
 
@@ -34,6 +36,7 @@ Vitest and Cypress. Static site deployed to GitHub Pages.
 - Code must work zoneless and with OnPush. No reliance on zone.js.
 - Strict typing. No `any`.
 - Code must be SSR-safe: never touch window, document or localStorage directly. Use inject(DOCUMENT), afterNextRender() or isPlatformBrowser().
+- All user-facing text is translatable: i18n attributes in templates, $localize in TypeScript. Spanish is the source language; English lives in src/locale/messages.en.xlf.
 
 ## Testing
 
