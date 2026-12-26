@@ -16,12 +16,13 @@
     "cy:open": "cypress open",
     "cy:run": "cypress run --browser edge",
     "cy:run:ci": "cypress run --browser chrome",
-    "e2e": "start-server-and-test start http://localhost:4200 cy:run",
-    "e2e:ci": "start-server-and-test start http://localhost:4200 cy:run:ci",
     "e2e:open": "start-server-and-test start http://localhost:4200 cy:open",
     "typecheck:e2e": "tsc -p cypress/tsconfig.json --noEmit",
     "start:en": "ng serve --configuration=en",
-    "i18n:extract": "ng extract-i18n --output-path src/locale"
+    "i18n:extract": "ng extract-i18n --output-path src/locale",
+    "serve:dist": "http-server dist/portfolio/browser -p 4200 -s -c-1",
+    "e2e": "npm run build && start-server-and-test serve:dist http://localhost:4200 cy:run",
+    "e2e:ci": "start-server-and-test serve:dist http://localhost:4200 cy:run:ci"
   },
   "lint-staged": {
     "*.{ts,html}": [
@@ -58,6 +59,7 @@
     "angular-eslint": "22.9.0",
     "cypress": "^16.7.0",
     "eslint": "^10.17.0",
+    "http-server": "^14.1.1",
     "husky": "^9.1.7",
     "jsdom": "^31.0.0",
     "lint-staged": "^17.7.1",
