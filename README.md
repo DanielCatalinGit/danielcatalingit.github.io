@@ -1,59 +1,58 @@
-# Portfolio
+# danielcatalingit.github.io
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.2.
+[![CI](https://github.com/DanielCatalinGit/danielcatalingit.github.io/actions/workflows/ci.yml/badge.svg)](https://github.com/DanielCatalinGit/danielcatalingit.github.io/actions/workflows/ci.yml)
 
-## Development server
+Personal portfolio of Daniel Catalin, Senior Frontend Engineer.
+It doubles as a production-ready Angular 22 starter: tooling, architecture
+and CI were in place before the first feature.
 
-To start a local development server, run:
+## Stack
 
-```bash
-ng serve
-```
+Angular 22 (standalone, zoneless, OnPush) · TypeScript 6 (strict) · Tailwind CSS 4 ·
+Vitest · Cypress · ESLint · Prettier · Husky · GitHub Actions
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Getting started
 
-## Code scaffolding
+Use the Node version in `.nvmrc`.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+    npm ci
+    npm start      # http://localhost:4200
 
-```bash
-ng generate component component-name
-```
+## Scripts
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+| Command           | What it does                                     |
+| ----------------- | ------------------------------------------------ |
+| `npm start`       | Dev server                                       |
+| `npm run build`   | Production build                                 |
+| `npm test`        | Unit tests in watch mode                         |
+| `npm run test:ci` | Unit tests once, with 80% coverage thresholds    |
+| `npm run e2e`     | End-to-end tests with Cypress                    |
+| `npm run lint`    | ESLint, including architecture boundaries        |
+| `npm run format`  | Prettier                                         |
 
-```bash
-ng generate --help
-```
+## Architecture
 
-## Building
+    src/app/
+    ├── core/       app-wide singletons: layout, SEO, configuration
+    ├── shared/     reusable, domain-agnostic UI and utilities
+    └── features/   one folder per domain, imported only through its index.ts
 
-To build the project run:
+Layer boundaries are enforced by ESLint. Decisions are recorded in [docs/adr](docs/adr).
 
-```bash
-ng build
-```
+## Quality gates
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+- pre-commit: ESLint and Prettier on staged files
+- commit-msg: Conventional Commits, checked by commitlint
+- pre-push: unit tests with coverage
+- CI: lint, format, unit tests, build and e2e on every push and pull request
 
-## Running unit tests
+## Working with AI agents
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+[AGENTS.md](AGENTS.md) holds the project rules for AI coding agents.
+Agents propose changes; a human reviews and commits every one of them.
 
-```bash
-ng test
-```
+## Using it as a starter
 
-## Running end-to-end tests
+The `starter-template` tag marks the commit with tooling and architecture only:
 
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+    git clone --branch starter-template https://github.com/DanielCatalinGit/danielcatalingit.github.io.git my-app
