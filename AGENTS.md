@@ -33,6 +33,7 @@ Vitest and Cypress. Static site deployed to GitHub Pages.
 - `inject()` instead of constructor injection.
 - Code must work zoneless and with OnPush. No reliance on zone.js.
 - Strict typing. No `any`.
+- Code must be SSR-safe: never touch window, document or localStorage directly. Use inject(DOCUMENT), afterNextRender() or isPlatformBrowser().
 
 ## Testing
 
