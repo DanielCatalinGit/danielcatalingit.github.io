@@ -43,6 +43,7 @@ Vitest and Cypress. Static site deployed to GitHub Pages.
 - Every component and service has a Vitest spec next to it.
 - Never lower coverage thresholds.
 - E2E specs live in `cypress/e2e`. Select elements by semantic tag, role or `data-testid`, never by CSS classes.
+- E2E: npm run e2e (production build, headless) or npm run e2e:open (dev server, interactive)
 
 ## Rules for agents
 
