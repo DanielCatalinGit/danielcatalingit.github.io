@@ -25,7 +25,7 @@
       "eslint --fix",
       "prettier --write"
     ],
-    "*.{css,scss,json,md,js,mjs}": "prettier --write"
+    "*.{css,scss,json,md,js,mjs,yml,yaml}": "prettier --write"
   },
   "engines": {
     "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
