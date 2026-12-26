@@ -20,15 +20,15 @@ Use the Node version in `.nvmrc`.
 
 ## Scripts
 
-| Command           | What it does                                     |
-| ----------------- | ------------------------------------------------ |
-| `npm start`       | Dev server                                       |
-| `npm run build`   | Production build                                 |
-| `npm test`        | Unit tests in watch mode                         |
-| `npm run test:ci` | Unit tests once, with 80% coverage thresholds    |
-| `npm run e2e`     | End-to-end tests with Cypress                    |
-| `npm run lint`    | ESLint, including architecture boundaries        |
-| `npm run format`  | Prettier                                         |
+| Command           | What it does                                  |
+| ----------------- | --------------------------------------------- |
+| `npm start`       | Dev server                                    |
+| `npm run build`   | Production build                              |
+| `npm test`        | Unit tests in watch mode                      |
+| `npm run test:ci` | Unit tests once, with 80% coverage thresholds |
+| `npm run e2e`     | End-to-end tests with Cypress                 |
+| `npm run lint`    | ESLint, including architecture boundaries     |
+| `npm run format`  | Prettier                                      |
 
 ## Architecture
 
